@@ -8,9 +8,9 @@ Let's code on Swift 5
 
 ## Technologies
 
-- [Swift](https://www.swift.org/documentation/) for codeing
+- [Advent 2024](https://adventofcode.com/2024) - [Swift 5](https://www.swift.org/documentation/) for codeing
+- [Advent 2026](https://adventofcode.com/2026) - JavaScript for codeing
 
-#
-- [Advent](https://adventofcode.com/2024) 2024
+
 ## License
-MIT license. See the [LICENSE](https://github.com/KsArt-IT/AdventOfCode2024?tab=MIT-1-ov-file) file for details.
+MIT license. See the [LICENSE](https://github.com/KsArt-IT/AdventOfCode?tab=MIT-1-ov-file) file for details.
